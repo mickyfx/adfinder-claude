@@ -1,7 +1,7 @@
 {
   "name": "adfinder",
   "displayName": "AdFinder: Competitor Ads",
-  "version": "0.6.1",
+  "version": "0.6.3",
   "description": "Find competitor ads in Meta, TikTok, Google and LinkedIn ad libraries. Research public posts on X/Twitter and Reddit, compare creative ideas, and explore profiles and available transcripts.",
   "author": {
     "name": "Storez LLC",
@@ -19,7 +19,7 @@
   "documentationUrl": "https://adfinder.app",
   "supportUrl": "https://adfinder.app/plugin-support.html",
   "privacyPolicyUrl": "https://adfinder.app/plugin-privacy.html",
-  "termsOfServiceUrl": "https://adfinder.app/legal/plugin-terms-v1.html",
+  "termsOfServiceUrl": "https://adfinder.app/legal/plugin-terms-v2.html",
   "license": "LicenseRef-Storez-Proprietary",
   "repository": "https://github.com/mickyfx/adfinder-claude"
 }

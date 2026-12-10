@@ -26,6 +26,6 @@ The seven bundled Skills cover getting started, competitor ads, creative referen
 
 ## Support and terms
 
-[Website](https://adfinder.app) · [Support](https://adfinder.app/plugin-support.html) · [Privacy](https://adfinder.app/plugin-privacy.html) · [Service terms](https://adfinder.app/legal/plugin-terms-v1.html)
+[Website](https://adfinder.app) · [Support](https://adfinder.app/plugin-support.html) · [Privacy](https://adfinder.app/plugin-privacy.html) · [Service terms](https://adfinder.app/legal/plugin-terms-v2.html)
 
-Contact: michael@storez.me. The service is for adults aged 18 and over. Package copyright and proprietary license: Storez LLC; see [LICENSE](LICENSE). Source visibility does not grant redistribution rights.
+Contact: michael@storez.me. The service is intended for a general audience, subject to your AI host's applicable age and permission requirements. Package copyright and proprietary license: Storez LLC; see [LICENSE](LICENSE). Source visibility does not grant redistribution rights.
